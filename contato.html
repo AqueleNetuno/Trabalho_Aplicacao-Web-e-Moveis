@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <script>
+        function validar() {
+
+            let nome = document.getElementById("nome").value;
+            let email = document.getElementById("email").value;
+            let msg = document.getElementById("msg").value;
+
+            if (nome == "" || email == "" || msg == "") {
+                alert("Preencha todos os campos!");
+            }
+
+            else if (email.indexOf("@") == -1 || email.indexOf(".") == -1) {
+                alert("Insira um email válido!");
+            }
+
+            else {
+                alert("Mensagem enviada com sucesso!");
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <ul style="margin: 5; padding: 0">
+        <li style="display: inline; background-color: gray; padding: 14px 16px; text-align: center"><a
+                href="index.html" style="color: white">Sobre mim</a></li>
+        <li style="display: inline; background-color: gray; padding: 14px 16px; text-align: center"><a
+                href="formacao.html" style="color: white">Formação</a></li>
+        <li style="display: inline; background-color: gray; padding: 14px 16px; text-align: center"><a
+                href="portifolio.html" style="color: white">Portifólio</a></li>
+        <li style="display: inline; background-color: gray; padding: 14px 16px; text-align: center"><a
+                href="contato.html" style="color: white">Contato</a></li>
+    </ul>
+
+    <form>
+        <table>
+            <tr>
+                <th><label for="nome">Nome:</label></th>
+                <td><input type="text" id="nome"></td>
+            </tr>
+            <tr>
+                <th><label for="email">E-mail:</label></th>
+                <td><input type="email" id="email"></td>
+            </tr>
+            <tr>
+                <th><label for="msg">Mensagem:</la- bel></th>
+                <td><textarea id="msg" rows="5" cols="22"></textarea></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><button onclick="validar()">Enviar</button></td>
+            </tr>
+        </table>
+    </form>
+</body>
+
+</html>
